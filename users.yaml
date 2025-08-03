@@ -1,0 +1,9 @@
+users:
+  - username: Raju
+    roles: [AmazonEC2FullAccess]            #index 0 
+
+  - username: baburao
+    roles: [AmazonS3ReadOnlyAccess]          # index 1
+
+  - username: Subrat
+    roles: [AmazonS3ReadOnlyAccess, AmazonEC2FullAccess]
